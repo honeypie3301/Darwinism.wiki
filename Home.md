@@ -87,3 +87,6 @@ Taking damage builds adrenaline (max 15). Converts to Regeneration that slowly f
  
 ### Devolution Lock `I` `II` `III`
 Drinking a lower tier while a higher one is active is refused. The lower tier effect is removed and a message is shown.
+
+
+<img width="716" height="121" alt="darwinism_logo_2" src="https://github.com/user-attachments/assets/4951a7b5-2563-4d72-970a-9d3ce3fc57b2" />
