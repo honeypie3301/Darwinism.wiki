@@ -1,7 +1,7 @@
 Welcome to the <img width="215" height="36" alt="darwinism_logo_2" src="https://github.com/user-attachments/assets/4951a7b5-2563-4d72-970a-9d3ce3fc57b2" style="vertical-align: -8px;" /> wiki!
 
 
-This is a tiered potion mod for a regular survival world or an SMP that grants progressive biological adaptations. Each tier builds on the last and cannot be downgraded.
+This is a tiered potion mod for your survival world or an SMP that grants progressive biological adaptations. Each tier builds on the last and cannot be downgraded.
 
 > Inspired by Compound V from a tv show "The Boys"
 
